@@ -59,81 +59,14 @@
   <section class="section">
     <div class="container shop-layout">
       <div>
-        <h2 style="font-size: 1.65rem; margin-bottom: 22px;" data-i18n="step1">01 / 挑选款式与规格</h2>
+        <h2 class="step-title" data-i18n="step1">01 / 挑选款式与规格</h2>
 
-        <div class="shop-row">
-          <img src="./assets/covers.svg" alt="Nipple Covers" />
-          <div>
-            <div class="item-row">
-              <h3 class="item-name" data-i18n="p1_name">云感超薄生物硅胶胸贴 (2对装)</h3>
-              <span class="item-price">RM 69</span>
-            </div>
-            <p class="item-note" data-i18n="p1_note">0.08cm 隐形渐薄边缘 · 遇水防汗不滑落 · 附赠随身收纳盒</p>
-            <div class="control-pair">
-              <select id="color1">
-                <option value="Ivory Fair / 象牙白肤色">Ivory Fair / 象牙白肤色</option>
-                <option value="Natural Nude / 自然裸肤色" selected>Natural Nude / 自然裸肤色</option>
-                <option value="Caramel Tan / 蜜糖小麦色">Caramel Tan / 蜜糖小麦色</option>
-              </select>
-              <select id="size1">
-                <option value="8cm (Cup A-C)" selected>8cm (Cup A-C)</option>
-                <option value="10cm (Cup D+)">10cm (Cup D+)</option>
-              </select>
-            </div>
-            <button class="btn btn-outline" style="padding: 10px 24px;" data-i18n="add_bag" onclick="addToBag('云感超薄生物硅胶胸贴 (2对装)', 'Cloud-Thin Bio-Silicone Covers (2 Pairs)', 69, 'size1', 'color1')">加入购物袋</button>
-          </div>
-        </div>
-
-        <div class="shop-row">
-          <img src="./assets/lift.svg" alt="Adhesive Bra" />
-          <div>
-            <div class="item-row">
-              <h3 class="item-name" data-i18n="p2_name">蝶翼前扣聚拢隐形胸贴</h3>
-              <span class="item-price">RM 89</span>
-            </div>
-            <p class="item-note" data-i18n="p2_note">露背吊带/礼服必备 · 蜂窝透气生物胶 · 温柔上托防外扩</p>
-            <div class="control-pair">
-              <select id="color2">
-                <option value="Mist Nude / 晨雾裸肤" selected>Mist Nude / 晨雾裸肤</option>
-                <option value="Noir Black / 静谧曜黑">Noir Black / 静谧曜黑</option>
-              </select>
-              <select id="size2">
-                <option value="Cup A (70A/75A)">Cup A (70A/75A)</option>
-                <option value="Cup B (70B/75B/80B)" selected>Cup B (70B/75B/80B)</option>
-                <option value="Cup C (75C/80C)">Cup C (75C/80C)</option>
-              </select>
-            </div>
-            <button class="btn btn-outline" style="padding: 10px 24px;" data-i18n="add_bag" onclick="addToBag('蝶翼前扣聚拢隐形胸贴', 'Butterfly Front-Clasp Lift Adhesive Bra', 89, 'size2', 'color2')">加入购物袋</button>
-          </div>
-        </div>
-
-        <div class="shop-row">
-          <img src="./assets/bra.svg" alt="Wireless Bra" />
-          <div>
-            <div class="item-row">
-              <h3 class="item-name" data-i18n="p3_name">清风薄荷无痕软支撑文胸</h3>
-              <span class="item-price">RM 119</span>
-            </div>
-            <p class="item-note" data-i18n="p3_note">薄荷凉感纱线 · 100% 6A桑蚕丝里衬 · 零钢圈果冻软支撑</p>
-            <div class="control-pair">
-              <select id="color3">
-                <option value="Sage Green / 鼠尾草淡绿" selected>Sage Green / 鼠尾草淡绿</option>
-                <option value="Cream Oat / 奶油燕麦白">Cream Oat / 奶油燕麦白</option>
-                <option value="Milk Tea / 裸感奶茶色">Milk Tea / 裸感奶茶色</option>
-              </select>
-              <select id="size3">
-                <option value="S (70A/70B)">S (70A/70B)</option>
-                <option value="M (75B/75C)" selected>M (75B/75C)</option>
-                <option value="L (80B/80C)">L (80B/80C)</option>
-              </select>
-            </div>
-            <button class="btn btn-outline" style="padding: 10px 24px;" data-i18n="add_bag" onclick="addToBag('清风薄荷无痕软支撑文胸', 'Mint Breeze Seamless Soft-Support Bra', 119, 'size3', 'color3')">加入购物袋</button>
-          </div>
-        </div>
+        <p class="section-lead" style="margin:-12px 0 22px;" data-i18n="order_count">共 8 款，点击图片查看详细介绍</p>
+        <div id="productList"></div>
       </div>
 
       <div class="checkout-panel">
-        <h2 style="font-size: 1.65rem; margin-bottom: 16px;" data-i18n="step2">02 / 订单清单与支付</h2>
+        <h2 class="step-title" data-i18n="step2">02 / 订单清单与支付</h2>
         <div id="checkoutList"></div>
 
         <div style="display: flex; justify-content: space-between; padding: 18px 0; border-bottom: 1px solid var(--border); margin-bottom: 22px;">
@@ -234,5 +167,6 @@
   </footer>
 
   <script src="./app.js"></script>
+  <script src="./products.js"></script>
 </body>
 </html>

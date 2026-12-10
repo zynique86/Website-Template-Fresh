@@ -116,11 +116,11 @@
 
       <div class="grid-3">
         <div class="item-card">
-          <div class="item-media">
+          <div class="item-media" onclick="openProduct('covers')">
             <span class="float-badge" data-i18n="p1_badge">TOP 1 · 隐形胸贴</span>
             <img src="./assets/covers.svg" alt="Cloud-Thin Bio-Silicone Covers" />
             <img class="img-hover" src="./assets/covers-alt.svg" alt="Covers in three shades" />
-            <button class="quick-add-pill" data-i18n="quick_add" onclick="addToBag('云感超薄生物硅胶胸贴 (2对装)', 'Cloud-Thin Bio-Silicone Covers (2 Pairs)', 69, null, null)">+ 快速加入购物袋</button>
+            <button class="quick-add-pill" data-i18n="quick_add" onclick="event.stopPropagation(); addProduct('covers')">+ 快速加入购物袋</button>
           </div>
           <div class="shade-dots">
             <span class="dot" style="background: #F3DFD2;"></span>
@@ -135,11 +135,11 @@
         </div>
 
         <div class="item-card">
-          <div class="item-media">
+          <div class="item-media" onclick="openProduct('lift')">
             <span class="float-badge" data-i18n="p2_badge">PUSH-UP · 聚拢款</span>
             <img src="./assets/lift.svg" alt="Butterfly Front-Clasp Lift Adhesive Bra" />
             <img class="img-hover" src="./assets/lift-alt.svg" alt="Lift bra in Noir" />
-            <button class="quick-add-pill" data-i18n="quick_add" onclick="addToBag('蝶翼前扣聚拢隐形胸贴', 'Butterfly Front-Clasp Lift Adhesive Bra', 89, null, null)">+ 快速加入购物袋</button>
+            <button class="quick-add-pill" data-i18n="quick_add" onclick="event.stopPropagation(); addProduct('lift')">+ 快速加入购物袋</button>
           </div>
           <div class="shade-dots">
             <span class="dot" style="background: #E8CFC0;"></span>
@@ -153,11 +153,11 @@
         </div>
 
         <div class="item-card">
-          <div class="item-media">
+          <div class="item-media" onclick="openProduct('mintbra')">
             <span class="float-badge" data-i18n="p3_badge">DAILY BRA · 凉感文胸</span>
             <img src="./assets/bra.svg" alt="Mint Breeze Seamless Soft-Support Bra" />
             <img class="img-hover" src="./assets/bra-alt.svg" alt="Bra in Cream Oat" />
-            <button class="quick-add-pill" data-i18n="quick_add" onclick="addToBag('清风薄荷无痕软支撑文胸', 'Mint Breeze Seamless Soft-Support Bra', 119, null, null)">+ 快速加入购物袋</button>
+            <button class="quick-add-pill" data-i18n="quick_add" onclick="event.stopPropagation(); addProduct('mintbra')">+ 快速加入购物袋</button>
           </div>
           <div class="shade-dots">
             <span class="dot" style="background: #C7D4C8;"></span>
@@ -287,5 +287,6 @@
   </footer>
 
   <script src="./app.js"></script>
+  <script src="./products.js"></script>
 </body>
 </html>

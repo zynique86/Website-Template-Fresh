@@ -76,6 +76,10 @@ const translations = {
     cta_title: "首单立减 <em>RM10</em>",
     cta_desc: "订阅后可获得首单优惠码，以及新色号和穿搭指南的第一手消息。",
     cta_btn: "订阅",
+    mat_hint: "点击任意材质或产品，查看详细介绍",
+    details_more: "查看详细介绍 →",
+    all_products: "全部产品与材质",
+    order_count: "共 8 款，点击图片查看详细介绍",
 
     about_tag: "BRAND & FOUNDER",
     about_title: "关于主理人与设计初心",
@@ -193,6 +197,10 @@ const translations = {
     cta_title: "RM10 off <em>your first order</em>",
     cta_desc: "Subscribe for a first-order code, plus early news on new shades and styling guides.",
     cta_btn: "Subscribe",
+    mat_hint: "Tap any material or product to see the full details",
+    details_more: "See details →",
+    all_products: "Every Product & Its Materials",
+    order_count: "8 styles. Tap a picture for full details",
 
     about_tag: "BRAND & FOUNDER",
     about_title: "About the Founder & Vision",
@@ -294,6 +302,8 @@ function switchLang() {
   localStorage.setItem("bare_bloom_lang", lang);
   applyLang(lang);
   renderBag();
+  if (typeof renderProductsUI === "function") renderProductsUI();
+  if (typeof closeDetail === "function") closeDetail();
 }
 
 function applyLang(l) {
