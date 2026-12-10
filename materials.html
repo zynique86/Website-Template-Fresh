@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Materials &amp; Tech | BARE &amp; BLOOM</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="marquee-bar">
+    <div class="marquee-track">
+      <span data-i18n="marquee">满 RM120 全马免邮 · 胸贴系列均附赠随身镜面收纳盒 · 隐私保密礼盒发货 · 7天无忧尺寸调换</span>
+      <span data-i18n="marquee">满 RM120 全马免邮 · 胸贴系列均附赠随身镜面收纳盒 · 隐私保密礼盒发货 · 7天无忧尺寸调换</span>
+    </div>
+  </div>
+
+  <header>
+    <div class="container navbar">
+      <a href="./index.html" class="brand">BARE &amp; BLOOM</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="./index.html" data-i18n="nav_home">首页</a></li>
+        <li><a href="./about.html" data-i18n="nav_about">品牌故事</a></li>
+        <li><a href="./materials.html" class="active" data-i18n="nav_materials">材质科技</a></li>
+        <li><a href="./order.html" data-i18n="nav_order">在线选购</a></li>
+        <li><a href="./contact.html" data-i18n="nav_contact">联系顾问</a></li>
+      </ul>
+      <div class="nav-right">
+        <button class="pill-btn" id="langBtn" onclick="switchLang()">EN / 中文</button>
+        <button class="pill-btn pill-btn-dark" onclick="openBag()"><span data-i18n="bag_btn">购物袋</span> (<span class="bag-count">0</span>)</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="sub-hero">
+    <div class="container">
+      <span class="eyebrow" data-i18n="mat_tag">MATERIAL &amp; TECH</span>
+      <h1 data-i18n="mat_title">材质与生物硅胶科技</h1>
+      <p data-i18n="mat_sub">医用级零敏生物粘胶与天然植物纤维，经得起每一寸肌肤的挑剔。</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid-3">
+        <div class="soft-card">
+          <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=800&q=85" alt="Bio Gel" style="aspect-ratio: 16/10; border-radius: 10px; margin-bottom: 18px;" />
+          <h3 style="font-size: 1.4rem; margin-bottom: 8px;" data-i18n="m1_title">医用级蜂窝生物粘胶</h3>
+          <p style="font-size: 0.88rem; color: var(--text-sub);" data-i18n="m1_desc">通过皮肤零刺激测试，中心预留无胶柔护区保护乳晕，遇水防汗稳固贴合，清水冲洗晾干即可重复佩戴 40+ 次。</p>
+        </div>
+
+        <div class="soft-card">
+          <img src="https://images.unsplash.com/photo-1620799139507-2a76f79a2f4d?auto=format&fit=crop&w=800&q=85" alt="Mint Yarn" style="aspect-ratio: 16/10; border-radius: 10px; margin-bottom: 18px;" />
+          <h3 style="font-size: 1.4rem; margin-bottom: 8px;" data-i18n="m2_title">薄荷微胶囊凉感纱线</h3>
+          <p style="font-size: 0.88rem; color: var(--text-sub);" data-i18n="m2_desc">将天然薄荷醇因子织入 60 支兰精莫代尔纤维中，接触肌肤瞬间带来清凉呼吸感，闷热天气依然清爽干爽。</p>
+        </div>
+
+        <div class="soft-card">
+          <img src="https://images.unsplash.com/photo-1528459801416-a9e53bbf4e17?auto=format&fit=crop&w=800&q=85" alt="Mulberry Silk" style="aspect-ratio: 16/10; border-radius: 10px; margin-bottom: 18px;" />
+          <h3 style="font-size: 1.4rem; margin-bottom: 8px;" data-i18n="m3_title">100% 6A 级桑蚕丝内衬</h3>
+          <p style="font-size: 0.88rem; color: var(--text-sub);" data-i18n="m3_desc">文胸罩杯内里全部采用天然桑蚕丝包裹，富含 18 种亲肤氨基酸，弱酸性温和呵护娇嫩肌肤。</p>
+        </div>
+      </div>
+
+      <div style="margin-top: 64px;">
+        <h2 style="font-size: 2rem; margin-bottom: 20px;" data-i18n="table_title">系列材质参数与保养方式</h2>
+        <div style="overflow-x: auto;">
+          <table class="clean-table">
+            <thead>
+              <tr>
+                <th>Product / 产品</th>
+                <th>Material / 主体材质</th>
+                <th>Adhesive &amp; Lining / 粘胶与里衬</th>
+                <th>Care / 清洁保养</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Cloud-Thin Bio-Silicone Covers<br />云感超薄生物硅胶胸贴</strong></td>
+                <td>100% Matte Liquid Silicone (0.08cm edge)</td>
+                <td>Glue-free center + Hypoallergenic Bio-Gel</td>
+                <td>Mild soap &amp; water rinse, air dry (40+ wears)</td>
+              </tr>
+              <tr>
+                <td><strong>Butterfly Front-Clasp Lift Bra<br />蝶翼前扣聚拢隐形胸贴</strong></td>
+                <td>Ultra-fine Spandex + Memory Foam Cup</td>
+                <td>Honeycomb Breathable Bio-Adhesive</td>
+                <td>Rinse adhesive surface after wear, store in case</td>
+              </tr>
+              <tr>
+                <td><strong>Mint Breeze Wireless Bra<br />清风薄荷无痕软支撑文胸</strong></td>
+                <td>76% Cooling Mint Nylon + 24% Spandex</td>
+                <td>100% 6A Mulberry Silk + Jelly Strip</td>
+                <td>Gentle hand wash below 30°C, dry in shade</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="overlay-bg" id="overlayBg" onclick="closeBag()"></div>
+  <aside class="drawer-panel" id="drawerPanel">
+    <div>
+      <div style="display: flex; justify-content: space-between; align-items: center; padding-bottom: 14px; border-bottom: 1px solid var(--border);">
+        <span class="serif" style="font-size: 1.45rem;" data-i18n="bag_title">我的购物袋</span>
+        <button onclick="closeBag()" style="background: none; border: none; font-size: 1.4rem; cursor: pointer;">×</button>
+      </div>
+      <div id="drawerList" style="overflow-y: auto; max-height: 66vh; padding-top: 8px;"></div>
+    </div>
+    <div style="border-top: 1px solid var(--border); padding-top: 16px;">
+      <div style="display: flex; justify-content: space-between; margin-bottom: 16px;">
+        <span style="font-size: 0.82rem;" data-i18n="bag_subtotal">商品小计</span>
+        <span id="drawerTotal" style="font-weight: 500;">RM 0</span>
+      </div>
+      <a href="./order.html" class="btn btn-primary" style="width: 100%;" data-i18n="bag_checkout">前往结账与支付</a>
+    </div>
+  </aside>
+
+  <footer>
+    <div class="container copy-line" style="padding-top: 0;">© 2026 BARE &amp; BLOOM. ALL RIGHTS RESERVED.</div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>

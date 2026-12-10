@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Concierge &amp; Contact | BARE &amp; BLOOM</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="marquee-bar">
+    <div class="marquee-track">
+      <span data-i18n="marquee">满 RM120 全马免邮 · 胸贴系列均附赠随身镜面收纳盒 · 隐私保密礼盒发货 · 7天无忧尺寸调换</span>
+      <span data-i18n="marquee">满 RM120 全马免邮 · 胸贴系列均附赠随身镜面收纳盒 · 隐私保密礼盒发货 · 7天无忧尺寸调换</span>
+    </div>
+  </div>
+
+  <header>
+    <div class="container navbar">
+      <a href="./index.html" class="brand">BARE &amp; BLOOM</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="./index.html" data-i18n="nav_home">首页</a></li>
+        <li><a href="./about.html" data-i18n="nav_about">品牌故事</a></li>
+        <li><a href="./materials.html" data-i18n="nav_materials">材质科技</a></li>
+        <li><a href="./order.html" data-i18n="nav_order">在线选购</a></li>
+        <li><a href="./contact.html" class="active" data-i18n="nav_contact">联系顾问</a></li>
+      </ul>
+      <div class="nav-right">
+        <button class="pill-btn" id="langBtn" onclick="switchLang()">EN / 中文</button>
+        <button class="pill-btn pill-btn-dark" onclick="openBag()"><span data-i18n="bag_btn">购物袋</span> (<span class="bag-count">0</span>)</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="sub-hero">
+    <div class="container">
+      <span class="eyebrow" data-i18n="contact_tag">CLIENT CONCIERGE</span>
+      <h1 data-i18n="contact_title">1 对 1 私人尺寸与穿搭顾问</h1>
+      <p data-i18n="contact_sub">不确定选 8cm 还是 10cm 胸贴？或需要露背礼服搭配建议？欢迎随时联系。</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container grid-2" style="align-items: start;">
+      <div>
+        <span class="eyebrow">GET IN TOUCH</span>
+        <h2 style="font-size: 2.1rem; margin-bottom: 24px;" data-i18n="contact_left">工作室与客服渠道</h2>
+
+        <div class="soft-card" style="margin-bottom: 16px;">
+          <h4 style="font-size: 0.78rem; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 6px;">FITTING STUDIO (BY APPOINTMENT)</h4>
+          <p style="font-size: 0.9rem; color: var(--text-sub);">Bangsar South, Kuala Lumpur · 预约制私人试衣体验</p>
+        </div>
+
+        <div class="soft-card" style="margin-bottom: 16px;">
+          <h4 style="font-size: 0.78rem; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 6px;">WHATSAPP &amp; WECHAT CONCIERGE</h4>
+          <p style="font-size: 0.9rem; color: var(--text-sub);">WhatsApp: <strong>+60 12-888 2026</strong> · WeChat: <strong>BareBloom_Care</strong></p>
+        </div>
+
+        <div class="soft-card">
+          <h4 style="font-size: 0.78rem; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 6px;">CREATOR &amp; BRAND COLLABS</h4>
+          <p style="font-size: 0.9rem; color: var(--text-sub);">collab@bareandbloom.com</p>
+        </div>
+      </div>
+
+      <div style="background: var(--bg-soft); border-radius: var(--radius-lg); padding: 40px 34px;">
+        <h3 style="font-size: 1.65rem; margin-bottom: 22px;" data-i18n="contact_right">发送在线咨询</h3>
+        <form onsubmit="submitContact(event)">
+          <div class="field">
+            <label data-i18n="f_name">您的称呼 *</label>
+            <input type="text" placeholder="Name / 称呼" required />
+          </div>
+          <div class="field">
+            <label>WhatsApp / WeChat / Email *</label>
+            <input type="text" placeholder="Contact details" required />
+          </div>
+          <div class="field">
+            <label>Topic / 咨询主题</label>
+            <select>
+              <option>Nipple Cover Size (8cm vs 10cm) / 胸贴尺寸推荐</option>
+              <option>Wireless Bra Fitting / 内衣罩杯测量指导</option>
+              <option>Order &amp; Delivery / 订单物流查询</option>
+              <option>Creator &amp; Brand Collab / 博主与品牌合作</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>Message / 详细留言 *</label>
+            <textarea rows="4" placeholder="Tell us your bra size or outfit style..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 6px;" data-i18n="submit_msg">提交咨询</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <div class="overlay-bg" id="overlayBg" onclick="closeBag()"></div>
+  <aside class="drawer-panel" id="drawerPanel">
+    <div>
+      <div style="display: flex; justify-content: space-between; align-items: center; padding-bottom: 14px; border-bottom: 1px solid var(--border);">
+        <span class="serif" style="font-size: 1.45rem;" data-i18n="bag_title">我的购物袋</span>
+        <button onclick="closeBag()" style="background: none; border: none; font-size: 1.4rem; cursor: pointer;">×</button>
+      </div>
+      <div id="drawerList" style="overflow-y: auto; max-height: 66vh; padding-top: 8px;"></div>
+    </div>
+    <div style="border-top: 1px solid var(--border); padding-top: 16px;">
+      <div style="display: flex; justify-content: space-between; margin-bottom: 16px;">
+        <span style="font-size: 0.82rem;" data-i18n="bag_subtotal">商品小计</span>
+        <span id="drawerTotal" style="font-weight: 500;">RM 0</span>
+      </div>
+      <a href="./order.html" class="btn btn-primary" style="width: 100%;" data-i18n="bag_checkout">前往结账与支付</a>
+    </div>
+  </aside>
+
+  <footer>
+    <div class="container copy-line" style="padding-top: 0;">© 2026 BARE &amp; BLOOM. ALL RIGHTS RESERVED.</div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>

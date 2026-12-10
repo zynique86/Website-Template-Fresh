@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Story | BARE &amp; BLOOM</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="marquee-bar">
+    <div class="marquee-track">
+      <span data-i18n="marquee">满 RM120 全马免邮 · 胸贴系列均附赠随身镜面收纳盒 · 隐私保密礼盒发货 · 7天无忧尺寸调换</span>
+      <span data-i18n="marquee">满 RM120 全马免邮 · 胸贴系列均附赠随身镜面收纳盒 · 隐私保密礼盒发货 · 7天无忧尺寸调换</span>
+    </div>
+  </div>
+
+  <header>
+    <div class="container navbar">
+      <a href="./index.html" class="brand">BARE &amp; BLOOM</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="./index.html" data-i18n="nav_home">首页</a></li>
+        <li><a href="./about.html" class="active" data-i18n="nav_about">品牌故事</a></li>
+        <li><a href="./materials.html" data-i18n="nav_materials">材质科技</a></li>
+        <li><a href="./order.html" data-i18n="nav_order">在线选购</a></li>
+        <li><a href="./contact.html" data-i18n="nav_contact">联系顾问</a></li>
+      </ul>
+      <div class="nav-right">
+        <button class="pill-btn" id="langBtn" onclick="switchLang()">EN / 中文</button>
+        <button class="pill-btn pill-btn-dark" onclick="openBag()"><span data-i18n="bag_btn">购物袋</span> (<span class="bag-count">0</span>)</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="sub-hero">
+    <div class="container">
+      <span class="eyebrow" data-i18n="about_tag">BRAND &amp; FOUNDER</span>
+      <h1 data-i18n="about_title">关于主理人与设计初心</h1>
+      <p data-i18n="about_sub">先取悦肌肤，再定义线条，做懂亚洲女性身形的独立贴身品牌。</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container grid-2">
+      <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=900&q=85" alt="Founder" style="border-radius: var(--radius-lg); aspect-ratio: 4/5;" />
+      <div>
+        <span class="eyebrow" data-i18n="story_tag">THE FOUNDER'S NOTE</span>
+        <h2 style="font-size: 2.4rem; margin-bottom: 18px;" data-i18n="founder_title">主理人：林清禾 (Claire Lin)</h2>
+        <p style="color: var(--text-sub); margin-bottom: 16px;" data-i18n="founder_p1">
+          作为一个日常喜欢穿露背裙、一字肩与轻薄针织的女生，我曾试过市面上几十款胸贴和无痕内衣——要么边缘厚重得像两块圆饼，要么炎热天气出汗后容易滑落。
+        </p>
+        <p style="color: var(--text-sub); margin-bottom: 24px;" data-i18n="founder_p2">
+          于是我创立了 BARE &amp; BLOOM。我们重新设计了 0.08cm 超薄渐变边缘与中心无胶保护区，并开发出融入薄荷微胶囊的凉感无痕内衣，让贴身衣物轻盈得像第二层呼吸。
+        </p>
+        <div style="background: var(--bg-sage); padding: 24px; border-radius: var(--radius-md);">
+          <p class="serif" style="font-size: 1.35rem; font-style: italic;" data-i18n="founder_quote">“好的内衣与胸贴，应该让你忘记它的存在，只留下松弛与自信。”</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="overlay-bg" id="overlayBg" onclick="closeBag()"></div>
+  <aside class="drawer-panel" id="drawerPanel">
+    <div>
+      <div style="display: flex; justify-content: space-between; align-items: center; padding-bottom: 14px; border-bottom: 1px solid var(--border);">
+        <span class="serif" style="font-size: 1.45rem;" data-i18n="bag_title">我的购物袋</span>
+        <button onclick="closeBag()" style="background: none; border: none; font-size: 1.4rem; cursor: pointer;">×</button>
+      </div>
+      <div id="drawerList" style="overflow-y: auto; max-height: 66vh; padding-top: 8px;"></div>
+    </div>
+    <div style="border-top: 1px solid var(--border); padding-top: 16px;">
+      <div style="display: flex; justify-content: space-between; margin-bottom: 16px;">
+        <span style="font-size: 0.82rem;" data-i18n="bag_subtotal">商品小计</span>
+        <span id="drawerTotal" style="font-weight: 500;">RM 0</span>
+      </div>
+      <a href="./order.html" class="btn btn-primary" style="width: 100%;" data-i18n="bag_checkout">前往结账与支付</a>
+    </div>
+  </aside>
+
+  <footer>
+    <div class="container copy-line" style="padding-top: 0;">© 2026 BARE &amp; BLOOM. ALL RIGHTS RESERVED.</div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
