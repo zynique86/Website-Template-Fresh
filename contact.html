@@ -8,16 +8,31 @@
 </head>
 <body>
   <div class="marquee-bar">
-    <div class="marquee-track">
-      <span data-i18n="marquee">满 RM120 全马免邮 · 胸贴系列均附赠随身镜面收纳盒 · 隐私保密礼盒发货 · 7天无忧尺寸调换</span>
-      <span data-i18n="marquee">满 RM120 全马免邮 · 胸贴系列均附赠随身镜面收纳盒 · 隐私保密礼盒发货 · 7天无忧尺寸调换</span>
+    <div class="marquee-group">
+      <span data-i18n="m_item1">满 RM120 全马免邮</span>
+      <span>✦</span>
+      <span data-i18n="m_item2">胸贴系列均附赠随身镜面收纳盒</span>
+      <span>✦</span>
+      <span data-i18n="m_item3">全程无字样隐私礼盒发货</span>
+      <span>✦</span>
+      <span data-i18n="m_item4">7 天无忧尺码调换保障</span>
+      <span>✦</span>
+    </div>
+    <div class="marquee-group" aria-hidden="true">
+      <span data-i18n="m_item1">满 RM120 全马免邮</span>
+      <span>✦</span>
+      <span data-i18n="m_item2">胸贴系列均附赠随身镜面收纳盒</span>
+      <span>✦</span>
+      <span data-i18n="m_item3">全程无字样隐私礼盒发货</span>
+      <span>✦</span>
+      <span data-i18n="m_item4">7 天无忧尺码调换保障</span>
+      <span>✦</span>
     </div>
   </div>
 
   <header>
     <div class="container navbar">
-      <a href="./index.html" class="brand">BARE &amp; BLOOM</a>
-      <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+      <a href="./index.html" class="brand">BARE <span class="amp">&amp;</span> BLOOM</a>
       <ul class="nav-links" id="navLinks">
         <li><a href="./index.html" data-i18n="nav_home">首页</a></li>
         <li><a href="./about.html" data-i18n="nav_about">品牌故事</a></li>
@@ -28,6 +43,7 @@
       <div class="nav-right">
         <button class="pill-btn" id="langBtn" onclick="switchLang()">EN / 中文</button>
         <button class="pill-btn pill-btn-dark" onclick="openBag()"><span data-i18n="bag_btn">购物袋</span> (<span class="bag-count">0</span>)</button>
+        <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
       </div>
     </div>
   </header>
@@ -46,23 +62,23 @@
         <span class="eyebrow">GET IN TOUCH</span>
         <h2 style="font-size: 2.1rem; margin-bottom: 24px;" data-i18n="contact_left">工作室与客服渠道</h2>
 
-        <div class="soft-card" style="margin-bottom: 16px;">
-          <h4 style="font-size: 0.78rem; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 6px;">FITTING STUDIO (BY APPOINTMENT)</h4>
-          <p style="font-size: 0.9rem; color: var(--text-sub);">Bangsar South, Kuala Lumpur · 预约制私人试衣体验</p>
+        <div class="soft-card contact-card" style="margin-bottom: 14px;">
+          <h4>FITTING STUDIO (BY APPOINTMENT)</h4>
+          <p>Bangsar South, Kuala Lumpur · 预约制私人试衣体验</p>
         </div>
 
-        <div class="soft-card" style="margin-bottom: 16px;">
-          <h4 style="font-size: 0.78rem; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 6px;">WHATSAPP &amp; WECHAT CONCIERGE</h4>
-          <p style="font-size: 0.9rem; color: var(--text-sub);">WhatsApp: <strong>+60 12-888 2026</strong> · WeChat: <strong>BareBloom_Care</strong></p>
+        <div class="soft-card contact-card" style="margin-bottom: 14px;">
+          <h4>WHATSAPP &amp; WECHAT CONCIERGE</h4>
+          <p>WhatsApp: <strong>+60 12-888 2026</strong> · WeChat: <strong>BareBloom_Care</strong></p>
         </div>
 
-        <div class="soft-card">
-          <h4 style="font-size: 0.78rem; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 6px;">CREATOR &amp; BRAND COLLABS</h4>
-          <p style="font-size: 0.9rem; color: var(--text-sub);">collab@bareandbloom.com</p>
+        <div class="soft-card contact-card">
+          <h4>CREATOR &amp; BRAND COLLABS</h4>
+          <p>collab@bareandbloom.com</p>
         </div>
       </div>
 
-      <div style="background: var(--bg-soft); border-radius: var(--radius-lg); padding: 40px 34px;">
+      <div class="form-panel">
         <h3 style="font-size: 1.65rem; margin-bottom: 22px;" data-i18n="contact_right">发送在线咨询</h3>
         <form onsubmit="submitContact(event)">
           <div class="field">
@@ -111,7 +127,30 @@
   </aside>
 
   <footer>
-    <div class="container copy-line" style="padding-top: 0;">© 2026 BARE &amp; BLOOM. ALL RIGHTS RESERVED.</div>
+    <div class="container footer-cols">
+      <div>
+        <div class="brand" style="font-size: 1.4rem; margin-bottom: 14px;">BARE <span class="amp">&amp;</span> BLOOM</div>
+        <p style="font-size: 0.88rem; max-width: 320px;">Second-skin bio-silicone nipple covers and cooling wireless intimates crafted for effortless daily comfort.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="./about.html" data-i18n="nav_about">品牌故事</a></li>
+          <li><a href="./materials.html" data-i18n="nav_materials">材质科技</a></li>
+          <li><a href="./order.html" data-i18n="nav_order">在线选购</a></li>
+          <li><a href="./contact.html" data-i18n="nav_contact">联系顾问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Care &amp; Support</h4>
+        <ul>
+          <li>WhatsApp: +60 12-888 2026</li>
+          <li>Email: care@bareandbloom.com</li>
+          <li>Discreet Packaging · Privacy Guaranteed</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy-line">© 2026 BARE &amp; BLOOM. ALL RIGHTS RESERVED.</div>
   </footer>
 
   <script src="./app.js"></script>

@@ -8,16 +8,31 @@
 </head>
 <body>
   <div class="marquee-bar">
-    <div class="marquee-track">
-      <span data-i18n="marquee">满 RM120 全马免邮 · 胸贴系列均附赠随身镜面收纳盒 · 隐私保密礼盒发货 · 7天无忧尺寸调换</span>
-      <span data-i18n="marquee">满 RM120 全马免邮 · 胸贴系列均附赠随身镜面收纳盒 · 隐私保密礼盒发货 · 7天无忧尺寸调换</span>
+    <div class="marquee-group">
+      <span data-i18n="m_item1">满 RM120 全马免邮</span>
+      <span>✦</span>
+      <span data-i18n="m_item2">胸贴系列均附赠随身镜面收纳盒</span>
+      <span>✦</span>
+      <span data-i18n="m_item3">全程无字样隐私礼盒发货</span>
+      <span>✦</span>
+      <span data-i18n="m_item4">7 天无忧尺码调换保障</span>
+      <span>✦</span>
+    </div>
+    <div class="marquee-group" aria-hidden="true">
+      <span data-i18n="m_item1">满 RM120 全马免邮</span>
+      <span>✦</span>
+      <span data-i18n="m_item2">胸贴系列均附赠随身镜面收纳盒</span>
+      <span>✦</span>
+      <span data-i18n="m_item3">全程无字样隐私礼盒发货</span>
+      <span>✦</span>
+      <span data-i18n="m_item4">7 天无忧尺码调换保障</span>
+      <span>✦</span>
     </div>
   </div>
 
   <header>
     <div class="container navbar">
-      <a href="./index.html" class="brand">BARE &amp; BLOOM</a>
-      <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+      <a href="./index.html" class="brand">BARE <span class="amp">&amp;</span> BLOOM</a>
       <ul class="nav-links" id="navLinks">
         <li><a href="./index.html" data-i18n="nav_home">首页</a></li>
         <li><a href="./about.html" class="active" data-i18n="nav_about">品牌故事</a></li>
@@ -28,6 +43,7 @@
       <div class="nav-right">
         <button class="pill-btn" id="langBtn" onclick="switchLang()">EN / 中文</button>
         <button class="pill-btn pill-btn-dark" onclick="openBag()"><span data-i18n="bag_btn">购物袋</span> (<span class="bag-count">0</span>)</button>
+        <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
       </div>
     </div>
   </header>
@@ -42,7 +58,7 @@
 
   <section class="section">
     <div class="container grid-2">
-      <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=900&q=85" alt="Founder" style="border-radius: var(--radius-lg); aspect-ratio: 4/5;" />
+      <img src="./assets/founder.svg" alt="Founder" style="border-radius: 220px 220px var(--radius-lg) var(--radius-lg); aspect-ratio: 4/5; box-shadow: var(--shadow-soft);" />
       <div>
         <span class="eyebrow" data-i18n="story_tag">THE FOUNDER'S NOTE</span>
         <h2 style="font-size: 2.4rem; margin-bottom: 18px;" data-i18n="founder_title">主理人：林清禾 (Claire Lin)</h2>
@@ -52,8 +68,8 @@
         <p style="color: var(--text-sub); margin-bottom: 24px;" data-i18n="founder_p2">
           于是我创立了 BARE &amp; BLOOM。我们重新设计了 0.08cm 超薄渐变边缘与中心无胶保护区，并开发出融入薄荷微胶囊的凉感无痕内衣，让贴身衣物轻盈得像第二层呼吸。
         </p>
-        <div style="background: var(--bg-sage); padding: 24px; border-radius: var(--radius-md);">
-          <p class="serif" style="font-size: 1.35rem; font-style: italic;" data-i18n="founder_quote">“好的内衣与胸贴，应该让你忘记它的存在，只留下松弛与自信。”</p>
+        <div class="quote-card">
+          <p class="serif" data-i18n="founder_quote">“好的内衣与胸贴，应该让你忘记它的存在，只留下松弛与自信。”</p>
         </div>
       </div>
     </div>
@@ -78,7 +94,30 @@
   </aside>
 
   <footer>
-    <div class="container copy-line" style="padding-top: 0;">© 2026 BARE &amp; BLOOM. ALL RIGHTS RESERVED.</div>
+    <div class="container footer-cols">
+      <div>
+        <div class="brand" style="font-size: 1.4rem; margin-bottom: 14px;">BARE <span class="amp">&amp;</span> BLOOM</div>
+        <p style="font-size: 0.88rem; max-width: 320px;">Second-skin bio-silicone nipple covers and cooling wireless intimates crafted for effortless daily comfort.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="./about.html" data-i18n="nav_about">品牌故事</a></li>
+          <li><a href="./materials.html" data-i18n="nav_materials">材质科技</a></li>
+          <li><a href="./order.html" data-i18n="nav_order">在线选购</a></li>
+          <li><a href="./contact.html" data-i18n="nav_contact">联系顾问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Care &amp; Support</h4>
+        <ul>
+          <li>WhatsApp: +60 12-888 2026</li>
+          <li>Email: care@bareandbloom.com</li>
+          <li>Discreet Packaging · Privacy Guaranteed</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy-line">© 2026 BARE &amp; BLOOM. ALL RIGHTS RESERVED.</div>
   </footer>
 
   <script src="./app.js"></script>

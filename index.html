@@ -7,7 +7,7 @@
   <link rel="stylesheet" href="./style.css" />
 </head>
 <body>
-  <!-- 真正首尾无缝无限循环公告栏 -->
+  <!-- Announcement bar -->
   <div class="marquee-bar">
     <div class="marquee-group">
       <span data-i18n="m_item1">满 RM120 全马免邮</span>
@@ -33,8 +33,7 @@
 
   <header>
     <div class="container navbar">
-      <a href="./index.html" class="brand">BARE &amp; BLOOM</a>
-      <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+      <a href="./index.html" class="brand">BARE <span class="amp">&amp;</span> BLOOM</a>
       <ul class="nav-links" id="navLinks">
         <li><a href="./index.html" class="active" data-i18n="nav_home">首页</a></li>
         <li><a href="./about.html" data-i18n="nav_about">品牌故事</a></li>
@@ -45,62 +44,66 @@
       <div class="nav-right">
         <button class="pill-btn" id="langBtn" onclick="switchLang()">EN / 中文</button>
         <button class="pill-btn pill-btn-dark" onclick="openBag()"><span data-i18n="bag_btn">购物袋</span> (<span class="bag-count">0</span>)</button>
+        <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
       </div>
     </div>
   </header>
 
-  <!-- 3屏自动无限循环轮播封面 Banner -->
-  <section class="hero-wrap">
-    <div class="container">
-      <div class="hero-slider" id="heroSlider">
-        <!-- Slide 1 -->
-        <div class="hero-slide active">
-          <img src="https://images.pexels.com/photos/6311392/pexels-photo-6311392.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Soft Minimal Intimates" />
-          <div class="hero-content">
-            <span class="tag-pill" data-i18n="hero_tag">SECOND-SKIN COLLECTION · 2026</span>
-            <h1 data-i18n="hero_title">裸感无痕，<br />把穿衣自由还给肌肤</h1>
-            <p data-i18n="hero_desc">专为露背吊带、轻薄白 T 与日常通勤设计。0.08cm 渐薄生物硅胶胸贴与薄荷凉感无钢圈文胸，全天候隐形零束缚。</p>
-            <a href="./order.html" class="btn btn-glass" data-i18n="hero_cta">探索并选购</a>
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow" data-i18n="hero_tag">SECOND-SKIN COLLECTION · 2026</span>
+        <h1 data-i18n="hero_title_new">裸感无痕，<br />把穿衣自由<br /><em>还给肌肤</em></h1>
+        <p data-i18n="hero_desc">专为露背吊带、轻薄白 T 与日常通勤设计。0.08cm 渐薄生物硅胶胸贴与薄荷凉感无钢圈文胸，全天候隐形零束缚。</p>
+        <div class="hero-actions">
+          <a href="./order.html" class="btn btn-primary" data-i18n="hero_cta">探索并选购</a>
+          <a href="./materials.html" class="btn btn-light" data-i18n="slide3_cta">了解材质科技</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>0.08<small style="font-size: 0.55em;">cm</small></strong><span data-i18n="stat1">隐形渐薄边缘</span></div>
+          <div><strong>40+</strong><span data-i18n="stat2">次水洗重复佩戴</span></div>
+          <div><strong>6A</strong><span data-i18n="stat3">桑蚕丝里衬</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="art"><img src="./assets/hero.svg" alt="Bio-silicone nipple covers with mirror case" /></div>
+        <div class="hero-note">
+          <div class="swatches">
+            <span style="background: #F3DFD2;"></span>
+            <span style="background: #DFC1AE;"></span>
+            <span style="background: #B88E76;"></span>
           </div>
-        </div>
-
-        <!-- Slide 2 -->
-        <div class="hero-slide">
-          <img src="https://images.pexels.com/photos/6707628/pexels-photo-6707628.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Bio Silicone Nipple Covers" />
-          <div class="hero-content">
-            <span class="tag-pill" data-i18n="slide2_tag">BIO-SILICONE COVERS</span>
-            <h1 data-i18n="slide2_title">0.08cm 渐薄边缘，<br />遇水防汗稳固隐形</h1>
-            <p data-i18n="slide2_desc">中心无胶温柔呵护敏感肌，水洗风干即可重复佩戴 40+ 次，随盒附赠便携镜面收纳盒。</p>
-            <a href="./order.html" class="btn btn-glass" data-i18n="slide2_cta">选购隐形胸贴</a>
-          </div>
-        </div>
-
-        <!-- Slide 3 -->
-        <div class="hero-slide">
-          <img src="https://images.pexels.com/photos/4041392/pexels-photo-4041392.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Silk & Mint Wireless Bra" />
-          <div class="hero-content">
-            <span class="tag-pill" data-i18n="slide3_tag">COOLING MINT &amp; 6A SILK</span>
-            <h1 data-i18n="slide3_title">天然桑蚕丝里衬，<br />宛若清晨微风拂过</h1>
-            <p data-i18n="slide3_desc">将薄荷微胶囊凉感纱线与 6A 桑蚕丝融为一体，告别闷热钢圈勒痕。</p>
-            <a href="./materials.html" class="btn btn-glass" data-i18n="slide3_cta">了解材质科技</a>
-          </div>
-        </div>
-
-        <div class="slider-arrows">
-          <button class="arrow-circle" onclick="prevSlide()" aria-label="Previous">‹</button>
-          <button class="arrow-circle" onclick="nextSlide()" aria-label="Next">›</button>
-        </div>
-
-        <div class="slider-dots" id="sliderDots">
-          <button class="slider-dot active" onclick="goSlide(0)" aria-label="Slide 1"></button>
-          <button class="slider-dot" onclick="goSlide(1)" aria-label="Slide 2"></button>
-          <button class="slider-dot" onclick="goSlide(2)" aria-label="Slide 3"></button>
+          <p><strong data-i18n="note_title">3 种肤色色号</strong><span data-i18n="note_desc">贴合不同肤色，真正隐形</span></p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 明星单品陈列 -->
+  <!-- Trust strip -->
+  <section class="trust-strip">
+    <div class="container trust-grid">
+      <div class="trust-item">
+        <div class="trust-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 7h13v10H3zM16 10h3l2 3v4h-5"/><circle cx="7" cy="18" r="1.6"/><circle cx="18" cy="18" r="1.6"/></svg></div>
+        <div><strong data-i18n="t1_title">满 RM120 免邮</strong><span data-i18n="t1_desc">西马 2–4 个工作日送达</span></div>
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="8" width="16" height="12" rx="2"/><path d="M8 8V6a4 4 0 0 1 8 0v2"/></svg></div>
+        <div><strong data-i18n="t2_title">隐私包装</strong><span data-i18n="t2_desc">外盒无任何品牌字样</span></div>
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3"/><path d="M18 3v4h-4M6 21v-4h4"/></svg></div>
+        <div><strong data-i18n="t3_title">7 天尺码调换</strong><span data-i18n="t3_desc">不合适？免费换一次</span></div>
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z"/></svg></div>
+        <div><strong data-i18n="t4_title">敏感肌友好</strong><span data-i18n="t4_desc">中心无胶，医用级生物胶</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bestsellers -->
   <section class="section">
     <div class="container">
       <div class="section-top">
@@ -108,16 +111,15 @@
           <span class="eyebrow" data-i18n="sec_essentials">CURATED ESSENTIALS</span>
           <h2 data-i18n="sec_bestsellers">本季人气星品</h2>
         </div>
-        <a href="./order.html" style="font-size: 0.84rem; color: var(--accent);" data-i18n="view_all">查看全部款式 →</a>
+        <a href="./order.html" class="link-arrow" data-i18n="view_all">查看全部款式 →</a>
       </div>
 
       <div class="grid-3">
-        <!-- 商品 1 -->
         <div class="item-card">
           <div class="item-media">
             <span class="float-badge" data-i18n="p1_badge">TOP 1 · 隐形胸贴</span>
-            <img src="https://images.pexels.com/photos/6311612/pexels-photo-6311612.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Nipple Covers" />
-            <img class="img-hover" src="https://images.pexels.com/photos/6707628/pexels-photo-6707628.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Nipple Covers Detail" />
+            <img src="./assets/covers.svg" alt="Cloud-Thin Bio-Silicone Covers" />
+            <img class="img-hover" src="./assets/covers-alt.svg" alt="Covers in three shades" />
             <button class="quick-add-pill" data-i18n="quick_add" onclick="addToBag('云感超薄生物硅胶胸贴 (2对装)', 'Cloud-Thin Bio-Silicone Covers (2 Pairs)', 69, null, null)">+ 快速加入购物袋</button>
           </div>
           <div class="shade-dots">
@@ -132,12 +134,11 @@
           <p class="item-note" data-i18n="p1_note">0.08cm 隐形渐薄边缘 · 遇水防汗不滑落 · 附赠随身收纳盒</p>
         </div>
 
-        <!-- 商品 2 -->
         <div class="item-card">
           <div class="item-media">
             <span class="float-badge" data-i18n="p2_badge">PUSH-UP · 聚拢款</span>
-            <img src="https://images.pexels.com/photos/6311387/pexels-photo-6311387.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Adhesive Bra" />
-            <img class="img-hover" src="https://images.pexels.com/photos/6311392/pexels-photo-6311392.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Adhesive Bra Detail" />
+            <img src="./assets/lift.svg" alt="Butterfly Front-Clasp Lift Adhesive Bra" />
+            <img class="img-hover" src="./assets/lift-alt.svg" alt="Lift bra in Noir" />
             <button class="quick-add-pill" data-i18n="quick_add" onclick="addToBag('蝶翼前扣聚拢隐形胸贴', 'Butterfly Front-Clasp Lift Adhesive Bra', 89, null, null)">+ 快速加入购物袋</button>
           </div>
           <div class="shade-dots">
@@ -151,12 +152,11 @@
           <p class="item-note" data-i18n="p2_note">露背吊带/礼服必备 · 蜂窝透气生物胶 · 温柔上托防外扩</p>
         </div>
 
-        <!-- 商品 3 -->
         <div class="item-card">
           <div class="item-media">
             <span class="float-badge" data-i18n="p3_badge">DAILY BRA · 凉感文胸</span>
-            <img src="https://images.pexels.com/photos/4041392/pexels-photo-4041392.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Wireless Bra" />
-            <img class="img-hover" src="https://images.pexels.com/photos/6311612/pexels-photo-6311612.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Silk Lining" />
+            <img src="./assets/bra.svg" alt="Mint Breeze Seamless Soft-Support Bra" />
+            <img class="img-hover" src="./assets/bra-alt.svg" alt="Bra in Cream Oat" />
             <button class="quick-add-pill" data-i18n="quick_add" onclick="addToBag('清风薄荷无痕软支撑文胸', 'Mint Breeze Seamless Soft-Support Bra', 119, null, null)">+ 快速加入购物袋</button>
           </div>
           <div class="shade-dots">
@@ -174,35 +174,86 @@
     </div>
   </section>
 
-  <!-- 品牌故事块 -->
-  <section class="section" style="padding-top: 20px;">
+  <!-- Shade finder -->
+  <section class="section" style="padding-top: 0;">
+    <div class="container">
+      <div class="shade-band">
+        <div>
+          <span class="eyebrow" data-i18n="shade_tag">FIND YOUR SHADE</span>
+          <h2 class="section-title" data-i18n="shade_title">选对色号，<br />才是<em>真正的隐形</em></h2>
+          <p data-i18n="shade_desc">我们按亚洲女性的常见肤色调出三种裸色。拿不准时，选比手腕内侧略深一点的那款。</p>
+          <a href="./contact.html" class="link-arrow" data-i18n="shade_cta">问问私人顾问 →</a>
+        </div>
+        <div class="shade-options">
+          <div class="shade-option">
+            <div class="swatch" style="background: #F3DFD2;"></div>
+            <strong>Ivory</strong>
+            <span data-i18n="shade1">象牙白 · 白皙肤色</span>
+          </div>
+          <div class="shade-option">
+            <div class="swatch" style="background: #DFC1AE;"></div>
+            <strong>Nude</strong>
+            <span data-i18n="shade2">自然裸 · 自然肤色</span>
+          </div>
+          <div class="shade-option">
+            <div class="swatch" style="background: #B88E76;"></div>
+            <strong>Caramel</strong>
+            <span data-i18n="shade3">蜜糖色 · 小麦肤色</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Founder note -->
+  <section class="section" style="padding-top: 0;">
     <div class="container">
       <div class="bento-story">
-        <img src="https://images.pexels.com/photos/3762875/pexels-photo-3762875.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Founder Story" />
+        <div class="art"><img src="./assets/founder.svg" alt="" /></div>
         <div class="bento-copy">
           <span class="eyebrow" data-i18n="story_tag">THE FOUNDER'S NOTE</span>
           <h2 data-i18n="story_title">“穿吊带与白衬衫时，我希望肩膀彻底放松。”</h2>
           <p data-i18n="story_desc">受够了传统胸贴闷汗过敏、普通文胸勒出红印，主理人联合生物硅胶实验室与纺织工坊，打磨出真正亲肤、透气、可安心穿一整天的贴身美学。</p>
+          <div class="signature">
+            <div class="avatar">C</div>
+            <div><strong>Claire Lin</strong><span data-i18n="founder_role">主理人 · BARE &amp; BLOOM</span></div>
+          </div>
           <a href="./about.html" class="btn btn-outline" data-i18n="story_btn">阅读主理人故事</a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 悬浮圆角购物袋抽屉 -->
+  <!-- CTA -->
+  <section style="padding-bottom: 0;">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 data-i18n="cta_title">首单立减 <em>RM10</em></h2>
+          <p data-i18n="cta_desc">订阅后可获得首单优惠码，以及新色号和穿搭指南的第一手消息。</p>
+        </div>
+        <form class="cta-form" onsubmit="event.preventDefault(); this.reset(); alert(lang === 'zh' ? '已订阅，谢谢！' : 'Subscribed, thank you!');">
+          <input type="email" placeholder="your@email.com" required aria-label="Email" />
+          <button type="submit" class="btn" data-i18n="cta_btn">订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bag drawer -->
   <div class="overlay-bg" id="overlayBg" onclick="closeBag()"></div>
   <aside class="drawer-panel" id="drawerPanel">
     <div>
       <div style="display: flex; justify-content: space-between; align-items: center; padding-bottom: 14px; border-bottom: 1px solid var(--border);">
-        <span class="serif" style="font-size: 1.45rem;" data-i18n="bag_title">我的购物袋</span>
-        <button onclick="closeBag()" style="background: none; border: none; font-size: 1.4rem; cursor: pointer;">×</button>
+        <span class="serif" style="font-size: 1.5rem;" data-i18n="bag_title">我的购物袋</span>
+        <button onclick="closeBag()" style="background: none; border: none; font-size: 1.5rem; cursor: pointer; color: var(--cocoa);" aria-label="Close">×</button>
       </div>
       <div id="drawerList" style="overflow-y: auto; max-height: 66vh; padding-top: 8px;"></div>
     </div>
     <div style="border-top: 1px solid var(--border); padding-top: 16px;">
       <div style="display: flex; justify-content: space-between; margin-bottom: 16px;">
-        <span style="font-size: 0.82rem;" data-i18n="bag_subtotal">商品小计</span>
-        <span id="drawerTotal" style="font-weight: 500;">RM 0</span>
+        <span style="font-size: 0.84rem;" data-i18n="bag_subtotal">商品小计</span>
+        <span id="drawerTotal" style="font-weight: 600;">RM 0</span>
       </div>
       <a href="./order.html" class="btn btn-primary" style="width: 100%;" data-i18n="bag_checkout">前往结账与支付</a>
     </div>
@@ -211,8 +262,8 @@
   <footer>
     <div class="container footer-cols">
       <div>
-        <div class="brand" style="font-size: 1.4rem; margin-bottom: 12px;">BARE &amp; BLOOM</div>
-        <p style="font-size: 0.85rem; max-width: 320px;">Second-skin bio-silicone nipple covers and cooling wireless intimates crafted for effortless daily comfort.</p>
+        <div class="brand" style="font-size: 1.4rem; margin-bottom: 14px;">BARE <span class="amp">&amp;</span> BLOOM</div>
+        <p style="font-size: 0.88rem; max-width: 320px;">Second-skin bio-silicone nipple covers and cooling wireless intimates crafted for effortless daily comfort.</p>
       </div>
       <div>
         <h4>Explore</h4>
